@@ -1,0 +1,20 @@
+{
+  "naskh": {
+    "family": "Qiyas Naskh",
+    "replaces": "Traditional Arabic",
+    "regular": {"letters": "amiri/Amiri-Regular.ttf", "latin": "amiri/Amiri-Regular.ttf", "size": 0.8133284780502436, "space": 500, "stroke": 54, "ascent": 2036, "descent": 1025},
+    "bold": {"letters": "amiri/Amiri-Bold.ttf", "latin": "amiri/Amiri-Bold.ttf", "size": 0.8573914480264649, "space": 500, "stroke": 71, "ascent": 2095, "descent": 1044}
+  },
+  "mubassat": {
+    "family": "Qiyas Mubassat",
+    "replaces": "Simplified Arabic",
+    "regular": {"letters": "noto/NotoNaskhArabicUI-Regular.ttf", "latin": "noto/NotoSerif-Regular.ttf", "size": 0.904676507959084, "space": 544, "stroke": 71, "ascent": 2416, "descent": 979},
+    "bold": {"letters": "noto/NotoNaskhArabicUI-Bold.ttf", "latin": "noto/NotoSerif-Bold.ttf", "size": 0.8857503684019321, "space": 556, "stroke": 112, "ascent": 2416, "descent": 989}
+  },
+  "jarida": {
+    "family": "Qiyas Jarida",
+    "replaces": "Sakkal Majalla",
+    "regular": {"letters": "amiri/Amiri-Regular.ttf", "latin": "amiri/Amiri-Regular.ttf", "size": 0.8998090748922551, "space": 478, "stroke": 37, "ascent": 1810, "descent": 1050, "digits": {"width": 405, "size": 0.92}},
+    "bold": {"letters": "amiri/Amiri-Bold.ttf", "latin": "amiri/Amiri-Bold.ttf", "size": 0.9373178652560455, "space": 498, "stroke": 40, "ascent": 1810, "descent": 1050, "digits": {"width": 405, "size": 0.9}}
+  }
+}
