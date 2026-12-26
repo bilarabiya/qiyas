@@ -7,6 +7,11 @@
 
 ### ملفات وورد العربية بحجمها على لينكس
 
+<a href="https://github.com/bilarabiya/qiyas/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/version-dark.svg"><img alt="الإصدار" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/version-light.svg"></picture></a>
+<a href="https://github.com/bilarabiya/qiyas/actions/workflows/test.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/tests-dark.svg"><img alt="الاختبارات" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/tests-light.svg"></picture></a>
+<a href="https://github.com/bilarabiya/qiyas/blob/main/OFL.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/license-dark.svg"><img alt="الرخصة" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/license-light.svg"></picture></a>
+<a href="https://bilarabiya.github.io/projects/qiyas/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/page-dark.svg"><img alt="الشرح في الموقع" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/qiyas/page-light.svg"></picture></a>
+
 </div>
 
 <div dir="rtl">
